@@ -1,0 +1,137 @@
+import i18n from './i18n';
+
+const extra = {
+  mr: {
+    staffLogin: 'अधिकारी / अॅडमिन लॉगिन',
+    landing: {
+      heroTitle: 'आपला माल विकणे आता सोपे',
+      heroSub:
+        'रांगेत तासनतास थांबू नका. घरबसल्या वेळ बुक करा, खरेदीचे वेळापत्रक पहा आणि आपल्या मालाची स्थिती जाणून घ्या.',
+      chips: ['⏱️ कमी प्रतीक्षा', '📅 वेळापत्रकाची माहिती', '📍 स्थितीची खात्री'],
+      problemsTitle: 'आम्ही काय सोडवतो',
+      problems: [
+        { icon: '⏱️', title: 'लांब प्रतीक्षा नाही', text: 'आधी वेळ बुक करा आणि क्रमांक मिळवा. केंद्रावर तासनतास रांगेत थांबण्याची गरज नाही.' },
+        { icon: '📅', title: 'वेळापत्रकाची माहिती', text: 'कोणत्या केंद्रावर, कोणते पीक, कोणत्या तारखांना खरेदी होणार ते एकाच ठिकाणी पहा.' },
+        { icon: '📍', title: 'स्थितीची खात्री', text: 'माल पोहोचला, प्रत तपासली, वजन झाले, पैसे पाठवले - प्रत्येक टप्पा आपल्याला दिसतो.' },
+      ],
+      howTitle: 'कसे वापरावे',
+      howSteps: [
+        { title: 'नोंदणी करा', text: 'ईमेल आणि जन्मतारखेने खाते उघडा.' },
+        { title: 'पीक व तारीख निवडा', text: 'खरेदी सुरू असलेले पीक आणि मोकळी तारीख निवडा.' },
+        { title: 'क्रमांक मिळवा', text: 'बुकिंग पक्के करा आणि आपला क्रमांक मिळवा.' },
+        { title: 'केंद्रावर जा', text: 'आपल्या तारखेला माल घेऊन जा आणि स्थिती पहा.' },
+      ],
+      mspTitle: 'पिकांचे हमीभाव',
+      mspNote: 'दर प्रति क्विंटल (₹)',
+      noRates: 'दर लवकरच उपलब्ध होतील.',
+      schedTitle: 'खरेदीचे वेळापत्रक',
+      noSched: 'सध्या कोणतेही वेळापत्रक नाही. कृपया नंतर पुन्हा पहा.',
+      perDay: 'दररोज {{count}} शेतकरी',
+      journeyTitle: 'आपल्या मालाचा प्रवास',
+      bringTitle: 'सोबत काय आणावे',
+      bringItems: ['आपला क्रमांक (बुकिंग)', 'आधार कार्ड / ओळखपत्र', 'बँक पासबुक', 'सातबारा / पीक पेरा नोंद'],
+      bringNote: 'केंद्रानुसार कागदपत्रे बदलू शकतात. खात्री करण्यासाठी केंद्रावर विचारा.',
+      faqTitle: 'नेहमीचे प्रश्न',
+      faq: [
+        { q: 'बुकिंग रद्द करता येते का?', a: 'होय. स्थिती "वेळ बुक झाली" असेपर्यंत "माझे बुकिंग" मधून रद्द करता येते.' },
+        { q: 'माल नाकारला तर काय?', a: 'कारण सांगितले जाईल (उदा. ओलावा जास्त). माल वाळवून नवीन वेळ बुक करा.' },
+        { q: 'इंटरनेट किंवा स्मार्टफोन नसेल तर?', a: 'केंद्रावरील अधिकारी आपली नोंदणी व बुकिंग करू शकतात.' },
+        { q: 'पैसे कधी मिळतील?', a: 'पैसे पाठवणे सुरू झाल्यावर स्थिती "पैसे पाठवणे सुरू" दिसेल. बँक खात्यात जमा होण्याचा वेळ बँकेवर अवलंबून असतो.' },
+      ],
+      helpTitle: 'मदत हवी आहे?',
+      helpText: 'केंद्रावरील अधिकारी आपल्याला नोंदणी व बुकिंगसाठी मदत करतील.',
+      helpline: 'हेल्पलाइन',
+      startNow: 'आजच सुरू करा',
+    },
+  },
+  hi: {
+    staffLogin: 'अधिकारी / एडमिन लॉगिन',
+    landing: {
+      heroTitle: 'अपनी फसल बेचना अब आसान',
+      heroSub:
+        'कतार में घंटों खड़े न रहें। घर बैठे स्लॉट बुक करें, खरीद का कार्यक्रम देखें और अपनी फसल की स्थिति जानें।',
+      chips: ['⏱️ कम इंतज़ार', '📅 कार्यक्रम की जानकारी', '📍 स्थिति की पक्की जानकारी'],
+      problemsTitle: 'हम क्या हल करते हैं',
+      problems: [
+        { icon: '⏱️', title: 'लंबा इंतज़ार नहीं', text: 'पहले से स्लॉट बुक करें और नंबर पाएँ। केंद्र पर घंटों कतार में खड़े रहने की ज़रूरत नहीं।' },
+        { icon: '📅', title: 'कार्यक्रम की जानकारी', text: 'किस केंद्र पर, कौन-सी फसल, किन तारीखों में खरीदी जाएगी, सब एक जगह देखें।' },
+        { icon: '📍', title: 'स्थिति की पक्की जानकारी', text: 'फसल पहुँची, गुणवत्ता जाँची, तौल हुई, भुगतान शुरू - हर चरण आपको दिखता है।' },
+      ],
+      howTitle: 'कैसे इस्तेमाल करें',
+      howSteps: [
+        { title: 'रजिस्टर करें', text: 'ईमेल और जन्म तिथि से खाता बनाएँ।' },
+        { title: 'फसल और तारीख चुनें', text: 'जिस फसल की खरीद चल रही है और खाली तारीख चुनें।' },
+        { title: 'नंबर पाएँ', text: 'बुकिंग पक्की करें और अपना नंबर पाएँ।' },
+        { title: 'केंद्र पर जाएँ', text: 'अपनी तारीख पर फसल लेकर जाएँ और स्थिति देखें।' },
+      ],
+      mspTitle: 'फसलों के एमएसपी',
+      mspNote: 'दर प्रति क्विंटल (₹)',
+      noRates: 'दर जल्द उपलब्ध होंगे।',
+      schedTitle: 'खरीद का कार्यक्रम',
+      noSched: 'अभी कोई कार्यक्रम नहीं है। कृपया बाद में फिर देखें।',
+      perDay: 'रोज़ {{count}} किसान',
+      journeyTitle: 'आपकी फसल का सफ़र',
+      bringTitle: 'साथ में क्या लाएँ',
+      bringItems: ['आपका नंबर (बुकिंग)', 'आधार कार्ड / पहचान पत्र', 'बैंक पासबुक', 'सातबारा / फसल बुवाई का रिकॉर्ड'],
+      bringNote: 'केंद्र के अनुसार दस्तावेज़ बदल सकते हैं। पक्का करने के लिए केंद्र पर पूछें।',
+      faqTitle: 'अक्सर पूछे जाने वाले सवाल',
+      faq: [
+        { q: 'क्या बुकिंग रद्द हो सकती है?', a: 'हाँ। जब तक स्थिति "स्लॉट बुक हुआ" है, "मेरी बुकिंग" से रद्द कर सकते हैं।' },
+        { q: 'फसल अस्वीकृत हो जाए तो?', a: 'कारण बताया जाएगा (जैसे नमी ज़्यादा)। फसल सुखाकर नया स्लॉट बुक करें।' },
+        { q: 'इंटरनेट या स्मार्टफोन न हो तो?', a: 'केंद्र के अधिकारी आपका रजिस्ट्रेशन और बुकिंग कर सकते हैं।' },
+        { q: 'पैसे कब मिलेंगे?', a: 'भुगतान शुरू होने पर स्थिति "भुगतान शुरू" दिखेगी। बैंक खाते में आने का समय बैंक पर निर्भर है।' },
+      ],
+      helpTitle: 'मदद चाहिए?',
+      helpText: 'केंद्र के अधिकारी रजिस्ट्रेशन और बुकिंग में आपकी मदद करेंगे।',
+      helpline: 'हेल्पलाइन',
+      startNow: 'आज ही शुरू करें',
+    },
+  },
+  en: {
+    staffLogin: 'Officer / Admin login',
+    landing: {
+      heroTitle: 'Selling your crop, made easy',
+      heroSub:
+        'No more hours in a queue. Book a slot from home, see procurement schedules and track the status of your crop.',
+      chips: ['⏱️ Less waiting', '📅 Schedule information', '📍 Clear status'],
+      problemsTitle: 'What we solve',
+      problems: [
+        { icon: '⏱️', title: 'No long waiting', text: 'Book a slot in advance and get a turn number. No need to stand in a long queue at the center.' },
+        { icon: '📅', title: 'Know the schedule', text: 'See which center buys which crop on which dates, all in one place.' },
+        { icon: '📍', title: 'Be sure of the status', text: 'Arrived, quality checked, weighed, payment started - you can see every step.' },
+      ],
+      howTitle: 'How it works',
+      howSteps: [
+        { title: 'Register', text: 'Create your account with your email and date of birth.' },
+        { title: 'Choose crop and date', text: 'Pick a crop that is being procured and a free date.' },
+        { title: 'Get your number', text: 'Confirm the booking and receive your turn number.' },
+        { title: 'Go to the center', text: 'Bring your crop on your date and follow the status.' },
+      ],
+      mspTitle: 'Crop MSP rates',
+      mspNote: 'Rate per quintal (₹)',
+      noRates: 'Rates will be available soon.',
+      schedTitle: 'Procurement schedule',
+      noSched: 'No schedule is running right now. Please check again later.',
+      perDay: '{{count}} farmers per day',
+      journeyTitle: 'The journey of your crop',
+      bringTitle: 'What to bring',
+      bringItems: ['Your turn number (booking)', 'Aadhaar card / ID proof', 'Bank passbook', '7/12 extract / crop sowing record'],
+      bringNote: 'Documents can differ by center. Please confirm with your center.',
+      faqTitle: 'Frequently asked questions',
+      faq: [
+        { q: 'Can I cancel a booking?', a: 'Yes. While the status is "Slot booked", cancel it from "My bookings".' },
+        { q: 'What if my crop is rejected?', a: 'You will see the reason (for example, moisture too high). Dry the crop and book a new slot.' },
+        { q: 'What if I have no internet or smartphone?', a: 'Officers at the center can register you and book a slot for you.' },
+        { q: 'When will I get my money?', a: 'When payment starts, the status changes to "Payment started". The time to reach your bank account depends on the bank.' },
+      ],
+      helpTitle: 'Need help?',
+      helpText: 'Officers at the center will help you register and book.',
+      helpline: 'Helpline',
+      startNow: 'Get started today',
+    },
+  },
+};
+
+Object.entries(extra).forEach(([lng, strings]) => {
+  i18n.addResourceBundle(lng, 'translation', strings, true, true);
+});
